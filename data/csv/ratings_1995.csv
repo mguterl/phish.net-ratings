@@ -1,7 +1,7 @@
 show_id,date,venue,city,state,country,rating
 december-31-1995-madison-square-garden-new-york-ny-usa,1995-12-31,Madison Square Garden,New York,NY,USA,4.792
 november-14-1995-university-of-central-florida-arena-orlando-fl-usa,1995-11-14,University of Central Florida Arena,Orlando,FL,USA,4.637
-december-14-1995-broome-county-arena-binghamton-ny-usa,1995-12-14,Broome County Veterans Memorial Arena,Binghamton,NY,USA,4.624
+december-14-1995-broome-county-arena-binghamton-ny-usa,1995-12-14,Broome County Veterans Memorial Arena,Binghamton,NY,USA,4.626
 december-01-1995-hersheypark-arena-hershey-pa-usa,1995-12-01,Hersheypark Arena,Hershey,PA,USA,4.589
 december-07-1995-niagara-falls-convention-center-niagara-falls-ny-usa,1995-12-07,Niagara Falls Convention Center,Niagara Falls,NY,USA,4.587
 october-31-1995-rosemont-horizon-rosemont-il-usa,1995-10-31,Rosemont Horizon,Rosemont,IL,USA,4.561
@@ -62,7 +62,7 @@ october-05-1995-memorial-coliseum-portland-or-usa,1995-10-05,Memorial Coliseum,P
 november-15-1995-sun-dome-university-of-south-florida-tampa-fl-usa,1995-11-15,"Sun Dome, University of South Florida",Tampa,FL,USA,3.58
 june-08-1995-the-delta-center-salt-lake-city-ut-usa,1995-06-08,The Delta Center,Salt Lake City,UT,USA,3.567
 december-04-1995-mullins-center-university-of-massachusetts-amherst-ma-usa,1995-12-04,"Mullins Center, University of Massachusetts",Amherst,MA,USA,3.551
-november-22-1995-usair-arena-landover-md-usa,1995-11-22,USAir Arena,Landover,MD,USA,3.551
+november-22-1995-usair-arena-landover-md-usa,1995-11-22,USAir Arena,Landover,MD,USA,3.55
 october-15-1995-austin-music-hall-austin-tx-usa,1995-10-15,Austin Music Hall,Austin,TX,USA,3.529
 june-09-1995-red-rocks-amphitheatre-morrison-co-usa,1995-06-09,Red Rocks Amphitheatre,Morrison,CO,USA,3.52
 september-30-1995-shoreline-amphitheatre-mountain-view-ca-usa,1995-09-30,Shoreline Amphitheatre,Mountain View,CA,USA,3.506
