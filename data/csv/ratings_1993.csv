@@ -1,7 +1,7 @@
 show_id,date,venue,city,state,country,rating
 december-31-1993-worcester-centrum-centre-worcester-ma-usa,1993-12-31,Worcester Centrum Centre,Worcester,MA,USA,4.746
 may-08-1993-field-house-university-of-new-hampshire-durham-nh-usa,1993-05-08,"Field House, University of New Hampshire",Durham,NH,USA,4.615
-august-13-1993-murat-theatre-indianapolis-in-usa,1993-08-13,Murat Theatre,Indianapolis,IN,USA,4.607
+august-13-1993-murat-theatre-indianapolis-in-usa,1993-08-13,Murat Theatre,Indianapolis,IN,USA,4.599
 august-14-1993-world-music-theatre-tinley-park-il-usa,1993-08-14,World Music Theatre,Tinley Park,IL,USA,4.599
 december-30-1993-cumberland-county-civic-center-portland-me-usa,1993-12-30,Cumberland County Civic Center,Portland,ME,USA,4.584
 february-20-1993-roxy-theatre-atlanta-ga-usa,1993-02-20,Roxy Theatre,Atlanta,GA,USA,4.555
@@ -14,7 +14,7 @@ august-28-1993-william-randolph-hearst-greek-theatre-berkeley-ca-usa,1993-08-28,
 august-15-1993-the-macauley-theater-louisville-ky-usa,1993-08-15,The Macauley Theater,Louisville,KY,USA,4.288
 may-05-1993-palace-theatre-albany-ny-usa,1993-05-05,Palace Theatre,Albany,NY,USA,4.281
 august-02-1993-ritz-theatre-tampa-fl-usa,1993-08-02,Ritz Theatre,Tampa,FL,USA,4.277
-may-06-1993-palace-theatre-albany-ny-usa,1993-05-06,Palace Theatre,Albany,NY,USA,4.277
+may-06-1993-palace-theatre-albany-ny-usa,1993-05-06,Palace Theatre,Albany,NY,USA,4.276
 august-17-1993-memorial-hall-kansas-city-ks-usa,1993-08-17,Memorial Hall,Kansas City,KS,USA,4.276
 august-12-1993-meadow-brook-music-festival-rochester-hills-mi-usa,1993-08-12,Meadow Brook Music Festival,Rochester Hills,MI,USA,4.214
 april-14-1993-american-theater-st-louis-mo-usa,1993-04-14,American Theater,St. Louis,MO,USA,4.203
@@ -40,7 +40,7 @@ april-25-1993-kuhl-gym-suny-geneseo-geneseo-ny-usa,1993-04-25,"Kuhl Gym, SUNY Ge
 february-03-1993-portland-expo-portland-me-usa,1993-02-03,Portland Expo,Portland,ME,USA,3.966
 march-28-1993-east-gym-humboldt-state-university-arcata-ca-usa,1993-03-28,"East Gym, Humboldt State University",Arcata,CA,USA,3.955
 august-25-1993-paramount-theatre-seattle-wa-usa,1993-08-25,Paramount Theatre,Seattle,WA,USA,3.951
-august-08-1993-nautica-stage-cleveland-oh-usa,1993-08-08,Nautica Stage,Cleveland,OH,USA,3.94
+august-08-1993-nautica-stage-cleveland-oh-usa,1993-08-08,Nautica Stage,Cleveland,OH,USA,3.939
 march-19-1993-the-greek-theatre-redlands-ca-usa,1993-03-19,The Greek Theatre,Redlands,CA,USA,3.93
 july-25-1993-waterloo-village-stanhope-nj-usa,1993-07-25,Waterloo Village,Stanhope,NJ,USA,3.927
 july-15-1993-cayuga-county-fairgrounds-weedsport-ny-usa,1993-07-15,Cayuga County Fairgrounds,Weedsport,NY,USA,3.919
@@ -96,7 +96,7 @@ march-06-1993-liberty-lunch-austin-tx-usa,1993-03-06,Liberty Lunch,Austin,TX,USA
 april-02-1993-mt-baker-theatre-bellingham-wa-usa,1993-04-02,Mt. Baker Theatre,Bellingham,WA,USA,3.56
 july-28-1993-grady-cole-center-charlotte-nc-usa,1993-07-28,Grady Cole Center,Charlotte,NC,USA,3.546
 april-30-1993-sports-center-university-of-hartford-west-hartford-ct-usa,1993-04-30,"Sports Center, University of Hartford",West Hartford,CT,USA,3.512
-march-24-1993-luther-burbank-center-for-the-arts-santa-rosa-ca-usa,1993-03-24,Luther Burbank Center for the Arts,Santa Rosa,CA,USA,3.495
+march-24-1993-luther-burbank-center-for-the-arts-santa-rosa-ca-usa,1993-03-24,Luther Burbank Center for the Arts,Santa Rosa,CA,USA,3.494
 march-21-1993-ventura-theatre-ventura-ca-usa,1993-03-21,Ventura Theatre,Ventura,CA,USA,3.488
 february-23-1993-the-edge-night-club-orlando-fl-usa,1993-02-23,The Edge Night Club,Orlando,FL,USA,3.485
 february-09-1993-auditorium-theatre-rochester-ny-usa,1993-02-09,Auditorium Theatre,Rochester,NY,USA,3.472
