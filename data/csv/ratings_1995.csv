@@ -1,21 +1,21 @@
 show_id,date,venue,city,state,country,rating
 december-31-1995-madison-square-garden-new-york-ny-usa,1995-12-31,Madison Square Garden,New York,NY,USA,4.793
 november-14-1995-university-of-central-florida-arena-orlando-fl-usa,1995-11-14,University of Central Florida Arena,Orlando,FL,USA,4.637
-december-14-1995-broome-county-arena-binghamton-ny-usa,1995-12-14,Broome County Veterans Memorial Arena,Binghamton,NY,USA,4.626
+december-14-1995-broome-county-arena-binghamton-ny-usa,1995-12-14,Broome County Veterans Memorial Arena,Binghamton,NY,USA,4.627
 december-01-1995-hersheypark-arena-hershey-pa-usa,1995-12-01,Hersheypark Arena,Hershey,PA,USA,4.589
 december-07-1995-niagara-falls-convention-center-niagara-falls-ny-usa,1995-12-07,Niagara Falls Convention Center,Niagara Falls,NY,USA,4.587
 october-31-1995-rosemont-horizon-rosemont-il-usa,1995-10-31,Rosemont Horizon,Rosemont,IL,USA,4.561
 december-29-1995-worcester-centrum-centre-worcester-ma-usa,1995-12-29,Worcester Centrum Centre,Worcester,MA,USA,4.529
 june-26-1995-saratoga-performing-arts-center-saratoga-springs-ny-usa,1995-06-26,Saratoga Performing Arts Center,Saratoga Springs,NY,USA,4.461
+december-09-1995-knickerbocker-arena-albany-ny-usa,1995-12-09,Knickerbocker Arena,Albany,NY,USA,4.436
 october-21-1995-pershing-auditorium-lincoln-ne-usa,1995-10-21,Pershing Auditorium,Lincoln,NE,USA,4.434
-december-09-1995-knickerbocker-arena-albany-ny-usa,1995-12-09,Knickerbocker Arena,Albany,NY,USA,4.433
-june-14-1995-mud-island-amphitheater-memphis-tn-usa,1995-06-14,Mud Island Amphitheater,Memphis,TN,USA,4.369
-june-22-1995-finger-lakes-performing-arts-center-canandaigua-ny-usa,1995-06-22,Finger Lakes Performing Arts Center,Canandaigua,NY,USA,4.289
+june-14-1995-mud-island-amphitheater-memphis-tn-usa,1995-06-14,Mud Island Amphitheater,Memphis,TN,USA,4.371
+june-22-1995-finger-lakes-performing-arts-center-canandaigua-ny-usa,1995-06-22,Finger Lakes Performing Arts Center,Canandaigua,NY,USA,4.29
 december-11-1995-cumberland-county-civic-center-portland-me-usa,1995-12-11,Cumberland County Civic Center,Portland,ME,USA,4.288
 june-20-1995-blossom-music-center-cuyahoga-falls-oh-usa,1995-06-20,Blossom Music Center,Cuyahoga Falls,OH,USA,4.274
 november-30-1995-ervin-j-nutter-center-wright-state-university-dayton-oh-usa,1995-11-30,"Ervin J. Nutter Center, Wright State University",Dayton,OH,USA,4.267
 december-17-1995-olympic-center-lake-placid-ny-usa,1995-12-17,Olympic Center,Lake Placid,NY,USA,4.221
-december-02-1995-new-haven-veterans-memorial-coliseum-new-haven-ct-usa,1995-12-02,New Haven Veterans Memorial Coliseum,New Haven,CT,USA,4.209
+december-02-1995-new-haven-veterans-memorial-coliseum-new-haven-ct-usa,1995-12-02,New Haven Veterans Memorial Coliseum,New Haven,CT,USA,4.207
 october-24-1995-dane-county-coliseum-madison-wi-usa,1995-10-24,Dane County Coliseum,Madison,WI,USA,4.19
 november-11-1995-the-fox-theatre-atlanta-ga-usa,1995-11-11,The Fox Theatre,Atlanta,GA,USA,4.179
 october-22-1995-assembly-hall-university-of-illinois-champaign-il-usa,1995-10-22,"Assembly Hall, University of Illinois",Champaign,IL,USA,4.174
@@ -70,9 +70,9 @@ november-16-1995-west-palm-beach-auditorium-west-palm-beach-fl-usa,1995-11-16,We
 october-06-1995-the-orpheum-theatre-vancouver-british-columbia-canada,1995-10-06,The Orpheum Theatre,Vancouver,British Columbia,Canada,3.492
 december-16-1995-olympic-center-lake-placid-ny-usa,1995-12-16,Olympic Center,Lake Placid,NY,USA,3.467
 october-02-1995-seattle-center-arena-seattle-wa-usa,1995-10-02,Seattle Center Arena,Seattle,WA,USA,3.441
-october-13-1995-will-rogers-auditorium-fort-worth-tx-usa,1995-10-13,Will Rogers Auditorium,Fort Worth,TX,USA,3.44
+october-13-1995-will-rogers-auditorium-fort-worth-tx-usa,1995-10-13,Will Rogers Auditorium,Fort Worth,TX,USA,3.439
 november-28-1995-knoxville-civic-coliseum-knoxville-tn-usa,1995-11-28,Knoxville Civic Coliseum,Knoxville,TN,USA,3.42
-june-07-1995-boise-state-university-pavilion-boise-id-usa,1995-06-07,Boise State University Pavilion,Boise,ID,USA,3.375
+june-07-1995-boise-state-university-pavilion-boise-id-usa,1995-06-07,Boise State University Pavilion,Boise,ID,USA,3.377
 october-20-1995-five-seasons-arena-cedar-rapids-ia-usa,1995-10-20,Five Seasons Arena,Cedar Rapids,IA,USA,3.347
 october-08-1995-adams-fieldhouse-university-of-montana-missoula-mt-usa,1995-10-08,"Adams Fieldhouse, University of Montana",Missoula,MT,USA,3.257
 june-13-1995-riverport-amphitheater-maryland-heights-mo-usa,1995-06-13,Riverport Amphitheater,Maryland Heights,MO,USA,3.206
