@@ -2,14 +2,14 @@ show_id,date,venue,city,state,country,rating
 october-26-2018-allstate-arena-rosemont-il-usa,2018-10-26,Allstate Arena,Rosemont,IL,USA,4.651
 december-29-2018-madison-square-garden-new-york-ny-usa,2018-12-29,Madison Square Garden,New York,NY,USA,4.63
 december-30-2018-madison-square-garden-new-york-ny-usa,2018-12-30,Madison Square Garden,New York,NY,USA,4.621
-august-03-2018-verizon-wireless-amphitheatre-at-encore-park-alpharetta-ga-usa,2018-08-03,Verizon Wireless Amphitheatre at Encore Park,Alpharetta,GA,USA,4.601
+august-03-2018-verizon-wireless-amphitheatre-at-encore-park-alpharetta-ga-usa,2018-08-03,Verizon Wireless Amphitheatre at Encore Park,Alpharetta,GA,USA,4.6
 november-02-2018-mgm-grand-garden-arena-las-vegas-nv-usa,2018-11-02,MGM Grand Garden Arena,Las Vegas,NV,USA,4.573
 october-31-2018-mgm-grand-garden-arena-las-vegas-nv-usa,2018-10-31,MGM Grand Garden Arena,Las Vegas,NV,USA,4.564
-august-31-2018-dicks-sporting-goods-park-commerce-city-co-usa,2018-08-31,Dick's Sporting Goods Park,Commerce City,CO,USA,4.547
+august-31-2018-dicks-sporting-goods-park-commerce-city-co-usa,2018-08-31,Dick's Sporting Goods Park,Commerce City,CO,USA,4.548
 august-12-2018-merriweather-post-pavilion-columbia-md-usa,2018-08-12,Merriweather Post Pavilion,Columbia,MD,USA,4.535
 october-19-2018-hampton-coliseum-hampton-va-usa,2018-10-19,Hampton Coliseum,Hampton,VA,USA,4.455
-july-22-2018-gorge-amphitheatre-george-wa-usa,2018-07-22,Gorge Amphitheatre,George,WA,USA,4.446
-november-03-2018-mgm-grand-garden-arena-las-vegas-nv-usa,2018-11-03,MGM Grand Garden Arena,Las Vegas,NV,USA,4.31
+july-22-2018-gorge-amphitheatre-george-wa-usa,2018-07-22,Gorge Amphitheatre,George,WA,USA,4.448
+november-03-2018-mgm-grand-garden-arena-las-vegas-nv-usa,2018-11-03,MGM Grand Garden Arena,Las Vegas,NV,USA,4.309
 august-05-2018-verizon-wireless-amphitheatre-at-encore-park-alpharetta-ga-usa,2018-08-05,Verizon Wireless Amphitheatre at Encore Park,Alpharetta,GA,USA,4.293
 july-24-2018-bill-graham-civic-auditorium-san-francisco-ca-usa,2018-07-24,Bill Graham Civic Auditorium,San Francisco,CA,USA,4.174
 november-01-2018-mgm-grand-garden-arena-las-vegas-nv-usa,2018-11-01,MGM Grand Garden Arena,Las Vegas,NV,USA,4.103
@@ -18,23 +18,23 @@ august-10-2018-coastal-credit-union-music-park-at-walnut-creek-raleigh-nc-usa,20
 october-23-2018-ascend-amphitheater-nashville-tn-usa,2018-10-23,Ascend Amphitheater,Nashville,TN,USA,3.98
 july-27-2018-the-forum-inglewood-ca-usa,2018-07-27,The Forum,Inglewood,CA,USA,3.97
 october-21-2018-hampton-coliseum-hampton-va-usa,2018-10-21,Hampton Coliseum,Hampton,VA,USA,3.896
-september-02-2018-dicks-sporting-goods-park-commerce-city-co-usa,2018-09-02,Dick's Sporting Goods Park,Commerce City,CO,USA,3.886
-december-31-2018-madison-square-garden-new-york-ny-usa,2018-12-31,Madison Square Garden,New York,NY,USA,3.884
+september-02-2018-dicks-sporting-goods-park-commerce-city-co-usa,2018-09-02,Dick's Sporting Goods Park,Commerce City,CO,USA,3.885
+december-31-2018-madison-square-garden-new-york-ny-usa,2018-12-31,Madison Square Garden,New York,NY,USA,3.883
 october-20-2018-hampton-coliseum-hampton-va-usa,2018-10-20,Hampton Coliseum,Hampton,VA,USA,3.873
 october-16-2018-times-union-center-albany-ny-usa,2018-10-16,Times Union Center,Albany,NY,USA,3.737
+july-20-2018-gorge-amphitheatre-george-wa-usa,2018-07-20,Gorge Amphitheatre,George,WA,USA,3.682
 october-27-2018-allstate-arena-rosemont-il-usa,2018-10-27,Allstate Arena,Rosemont,IL,USA,3.681
-july-20-2018-gorge-amphitheatre-george-wa-usa,2018-07-20,Gorge Amphitheatre,George,WA,USA,3.68
-october-28-2018-allstate-arena-rosemont-il-usa,2018-10-28,Allstate Arena,Rosemont,IL,USA,3.672
-september-01-2018-dicks-sporting-goods-park-commerce-city-co-usa,2018-09-01,Dick's Sporting Goods Park,Commerce City,CO,USA,3.582
+october-28-2018-allstate-arena-rosemont-il-usa,2018-10-28,Allstate Arena,Rosemont,IL,USA,3.676
+september-01-2018-dicks-sporting-goods-park-commerce-city-co-usa,2018-09-01,Dick's Sporting Goods Park,Commerce City,CO,USA,3.58
 july-28-2018-the-forum-inglewood-ca-usa,2018-07-28,The Forum,Inglewood,CA,USA,3.261
 july-25-2018-bill-graham-civic-auditorium-san-francisco-ca-usa,2018-07-25,Bill Graham Civic Auditorium,San Francisco,CA,USA,3.246
 july-17-2018-lake-tahoe-outdoor-arena-at-harveys-stateline-nv-usa,2018-07-17,Lake Tahoe Outdoor Arena at Harveys,Stateline,NV,USA,3.246
 october-24-2018-ascend-amphitheater-nashville-tn-usa,2018-10-24,Ascend Amphitheater,Nashville,TN,USA,3.214
-august-08-2018-bbt-pavilion-camden-nj-usa,2018-08-08,BB&T Pavilion,Camden,NJ,USA,3.202
-july-31-2018-austin360-amphitheater-del-valle-tx-usa,2018-07-31,Austin360 Amphitheater,Del Valle,TX,USA,3.088
+august-08-2018-bbt-pavilion-camden-nj-usa,2018-08-08,BB&T Pavilion,Camden,NJ,USA,3.2
+july-31-2018-austin360-amphitheater-del-valle-tx-usa,2018-07-31,Austin360 Amphitheater,Del Valle,TX,USA,3.089
 october-17-2018-times-union-center-albany-ny-usa,2018-10-17,Times Union Center,Albany,NY,USA,3.043
-july-21-2018-gorge-amphitheatre-george-wa-usa,2018-07-21,Gorge Amphitheatre,George,WA,USA,2.995
-august-07-2018-bbt-pavilion-camden-nj-usa,2018-08-07,BB&T Pavilion,Camden,NJ,USA,2.908
+july-21-2018-gorge-amphitheatre-george-wa-usa,2018-07-21,Gorge Amphitheatre,George,WA,USA,2.994
+august-07-2018-bbt-pavilion-camden-nj-usa,2018-08-07,BB&T Pavilion,Camden,NJ,USA,2.907
 july-18-2018-lake-tahoe-outdoor-arena-at-harveys-stateline-nv-usa,2018-07-18,Lake Tahoe Outdoor Arena at Harveys,Stateline,NV,USA,2.813
 december-28-2018-madison-square-garden-new-york-ny-usa,2018-12-28,Madison Square Garden,New York,NY,USA,2.756
-august-11-2018-merriweather-post-pavilion-columbia-md-usa,2018-08-11,Merriweather Post Pavilion,Columbia,MD,USA,2.652
+august-11-2018-merriweather-post-pavilion-columbia-md-usa,2018-08-11,Merriweather Post Pavilion,Columbia,MD,USA,2.649
